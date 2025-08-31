@@ -5,9 +5,15 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
+    "beautifulsoup4>=4.13.5",
     "langchain>=0.3.27",
+    "langchain-chroma>=0.2.5",
+    "langchain-community>=0.3.29",
     "langchain-groq>=0.3.7",
     "langchain-huggingface>=0.3.1",
+    "langchain-openai>=0.3.32",
     "langchain-pinecone>=0.2.11",
+    "langchain-tavily>=0.2.11",
     "python-dotenv>=1.1.1",
+    "sentence-transformers>=5.1.0",
 ]
